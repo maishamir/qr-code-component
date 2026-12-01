@@ -11,6 +11,10 @@
     flex-direction: column;
     justify-content: center;
 
+    @include desktop {
+
+    }
+
     &__container {
         background-color: white;
         padding: 1rem 1rem 2.5rem 1rem;
@@ -19,6 +23,20 @@
         gap: 1.5rem;
         border-radius: 1.25rem;
         box-shadow: 0 25px 25px 0 rgba(0,0,0,0.047);
+
+        @include tablet {
+            max-width: 50%;
+        margin: 0 auto;
+
+        }
+
+        @include desktop {
+            max-width: 30%;
+        margin: 0 auto;
+
+        }
+
+
     }
 
     &__img {
