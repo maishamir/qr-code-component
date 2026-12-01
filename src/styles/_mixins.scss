@@ -1,7 +1,7 @@
 @use "./variables" as *;
 
 @mixin desktop {
-  @media () {
+  @media (min-width: $desktop-breakpoint) {
     @content;
   }
 }
